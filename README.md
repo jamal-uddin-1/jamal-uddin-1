@@ -6,11 +6,20 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/jamal-uddin-1/jamal-uddin-1/main/assets/pipeline.svg" alt="pipeline" width="100%"/>
+<img src="assets/pipeline.svg" alt="pipeline" width="100%"/>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,linux,jenkins,githubactions,argocd,docker,kubernetes,helm,prometheus,grafana,kafka,postgres,redis,bash,py&perline=15" alt="stack"/>
+<img src="https://skillicons.dev/icons?i=aws,git,linux,jenkins,githubactions,docker,kubernetes,prometheus,grafana,kafka,postgres,redis,bash,py&perline=14" alt="stack"/>
+<br/>
+<img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"/> <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white"/> <img src="https://img.shields.io/badge/Loki-F5A800?style=for-the-badge&logo=grafana&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CERTIFIED-%E2%9C%94-3fb950?style=flat-square&labelColor=0d1117"/>
+<br/>
+<img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white&labelColor=232F3E"/>
+<img src="https://img.shields.io/badge/Redis-Certified-DC382D?style=for-the-badge&logo=redis&logoColor=white&labelColor=0d1117"/>
 
 <br/><br/>
 
