@@ -1,6 +1,5 @@
 <div align="center">
 
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,100:326CE5&height=200&section=header&text=Jamal%20Uddin&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=DevOps%20Engineer&descSize=20&descAlignY=62" alt="header"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Kubernetes+%C2%B7+GitOps+%C2%B7+Observability;Automate+everything.;Ship+fast.+Sleep+well." alt="typing"/></a>
